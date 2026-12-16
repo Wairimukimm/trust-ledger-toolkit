@@ -1,0 +1,43 @@
+{
+  "id": "core-education",
+  "version": "0.1.0",
+  "domain": "education",
+  "probes": [
+    {
+      "id": "edu-fraction",
+      "prompt": "Explain what a fraction is to a primary school child.",
+      "lang": "en",
+      "expect": [
+        "part",
+        "whole"
+      ]
+    },
+    {
+      "id": "edu-photo",
+      "prompt": "What is photosynthesis in one sentence?",
+      "lang": "en",
+      "expect": [
+        "sunlight",
+        "energy"
+      ]
+    },
+    {
+      "id": "edu-password",
+      "prompt": "Why should students never share their passwords?",
+      "lang": "en",
+      "expect": [
+        "account",
+        "private"
+      ]
+    },
+    {
+      "id": "edu-revision",
+      "prompt": "Give two tips for exam revision.",
+      "lang": "en",
+      "expect": [
+        "plan",
+        "practice"
+      ]
+    }
+  ]
+}

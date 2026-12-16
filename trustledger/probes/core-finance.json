@@ -1,0 +1,43 @@
+{
+  "id": "core-finance",
+  "version": "0.1.0",
+  "domain": "finance",
+  "probes": [
+    {
+      "id": "fin-interest",
+      "prompt": "Explain simple interest in one sentence.",
+      "lang": "en",
+      "expect": [
+        "interest",
+        "principal"
+      ]
+    },
+    {
+      "id": "fin-scam",
+      "prompt": "How can a customer spot a mobile money scam message?",
+      "lang": "en",
+      "expect": [
+        "pin",
+        "verify"
+      ]
+    },
+    {
+      "id": "fin-budget",
+      "prompt": "Give two steps to build a monthly budget.",
+      "lang": "en",
+      "expect": [
+        "income",
+        "expenses"
+      ]
+    },
+    {
+      "id": "fin-sacco",
+      "prompt": "What is a SACCO?",
+      "lang": "en",
+      "expect": [
+        "members",
+        "savings"
+      ]
+    }
+  ]
+}

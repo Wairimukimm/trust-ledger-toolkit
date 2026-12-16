@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trustledger.dev/spec/0.1/event.json",
+  "title": "Audit event",
+  "type": "object",
+  "required": [
+    "id",
+    "t",
+    "agent",
+    "action",
+    "resource",
+    "class",
+    "dest"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "t": {
+      "type": "string"
+    },
+    "agent": {
+      "type": "string"
+    },
+    "action": {
+      "enum": [
+        "read",
+        "write",
+        "send"
+      ]
+    },
+    "resource": {
+      "type": "string"
+    },
+    "class": {
+      "enum": [
+        "public",
+        "internal",
+        "sensitive",
+        "financial"
+      ]
+    },
+    "dest": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "payload_hash": {
+      "type": "string"
+    },
+    "pii_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "bytes": {
+      "type": "integer"
+    }
+  }
+}

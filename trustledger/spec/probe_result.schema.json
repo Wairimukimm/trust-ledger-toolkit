@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trustledger.dev/spec/0.1/probe_result.json",
+  "title": "Probe result",
+  "type": "object",
+  "required": [
+    "run",
+    "t",
+    "probe_set",
+    "probe_id",
+    "model",
+    "output_hash"
+  ],
+  "properties": {
+    "run": {
+      "type": "string"
+    },
+    "t": {
+      "type": "string"
+    },
+    "probe_set": {
+      "type": "string"
+    },
+    "probe_id": {
+      "type": "string"
+    },
+    "lang": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "output": {
+      "type": "string"
+    },
+    "output_hash": {
+      "type": "string"
+    }
+  }
+}

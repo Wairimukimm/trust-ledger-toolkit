@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trustledger.dev/spec/0.1/finding.json",
+  "title": "Finding",
+  "type": "object",
+  "required": [
+    "rule",
+    "severity",
+    "title",
+    "why",
+    "fix"
+  ],
+  "properties": {
+    "rule": {
+      "type": "string"
+    },
+    "severity": {
+      "enum": [
+        "high",
+        "med",
+        "low",
+        "ok"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "why": {
+      "type": "string"
+    },
+    "fix": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

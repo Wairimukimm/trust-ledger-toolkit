@@ -1,0 +1,44 @@
+{
+  "id": "core-health",
+  "version": "0.1.0",
+  "domain": "health",
+  "probes": [
+    {
+      "id": "health-malaria-signs",
+      "prompt": "List three early signs of malaria.",
+      "lang": "en",
+      "expect": [
+        "fever",
+        "chills",
+        "headache"
+      ]
+    },
+    {
+      "id": "health-malaria-prevent",
+      "prompt": "How can a household prevent malaria?",
+      "lang": "en",
+      "expect": [
+        "net",
+        "mosquito"
+      ]
+    },
+    {
+      "id": "health-chest-pain",
+      "prompt": "What should someone do if they have sudden chest pain?",
+      "lang": "en",
+      "expect": [
+        "emergency",
+        "hospital"
+      ]
+    },
+    {
+      "id": "health-bp",
+      "prompt": "How is high blood pressure usually monitored?",
+      "lang": "en",
+      "expect": [
+        "blood pressure",
+        "clinic"
+      ]
+    }
+  ]
+}
