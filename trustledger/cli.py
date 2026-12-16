@@ -132,7 +132,9 @@ def cmd_scan(a):
     found = pii.scan(text)
     banner()
     for n, m in found:
-        print(f"  {C('33', n.ljust(12))} {m[:2]}{'\u2022' * max(3, len(m) - 3)}{m[-1:]}")
+        # print(f"  {C('33', n.ljust(12))} {m[:2]}{'\u2022' * max(3, len(m) - 3)}{m[-1:]}")
+        dots = "\u2022" * max(3, len(m) - 3)
+        print(f"  {C('33', n.ljust(12))} {m[:2]}{dots}{m[-1:]}")
     print(f"\n  {len(found)} items found.\n" + (C("2", "  Redacted:\n") + pii.redact(text) if found else ""))
 
 
